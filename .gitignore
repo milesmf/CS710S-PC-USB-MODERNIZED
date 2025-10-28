@@ -1,0 +1,16 @@
+.vs/
+*.vsidx
+*.user
+*.suo
+*.exe
+*.dll
+*.obj
+*.pdb
+*.log
+bin/
+obj/
+*.cache
+*.tmp
+*.swp
+*.userprefs
+*.db
