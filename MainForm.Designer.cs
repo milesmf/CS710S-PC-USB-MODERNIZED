@@ -157,7 +157,9 @@
             // 
             // tb_silab_version
             // 
-            this.tb_silab_version.Location = new System.Drawing.Point(126, 16);
+            this.tb_silab_version.BackColor = System.Drawing.Color.White;
+            this.tb_silab_version.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.tb_silab_version.Location = new System.Drawing.Point(2, 2);
             this.tb_silab_version.Name = "tb_silab_version";
             this.tb_silab_version.ReadOnly = true;
             this.tb_silab_version.Size = new System.Drawing.Size(49, 20);
@@ -165,7 +167,9 @@
             // 
             // tb_bt_version
             // 
-            this.tb_bt_version.Location = new System.Drawing.Point(318, 16);
+            this.tb_bt_version.BackColor = System.Drawing.Color.White;
+            this.tb_bt_version.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.tb_bt_version.Location = new System.Drawing.Point(2, 2);
             this.tb_bt_version.Name = "tb_bt_version";
             this.tb_bt_version.ReadOnly = true;
             this.tb_bt_version.Size = new System.Drawing.Size(49, 20);
@@ -205,12 +209,14 @@
             // 
             // tb_rfid_version
             // 
-            this.tb_rfid_version.Location = new System.Drawing.Point(450, 16);
+            this.tb_rfid_version.BackColor = System.Drawing.Color.White;
+            this.tb_rfid_version.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.tb_rfid_version.Location = new System.Drawing.Point(2, 2);
             this.tb_rfid_version.MaxLength = 100;
             this.tb_rfid_version.Name = "tb_rfid_version";
             this.tb_rfid_version.ReadOnly = true;
             this.tb_rfid_version.Size = new System.Drawing.Size(67, 20);
-            this.tb_rfid_version.TabIndex = 27;
+            this.tb_rfid_version.TabIndex = 10;
             // 
             // btn_set_devicename
             // 
@@ -242,7 +248,9 @@
             // 
             // tb_trigger_state
             // 
-            this.tb_trigger_state.Location = new System.Drawing.Point(380, 53);
+            this.tb_trigger_state.BackColor = System.Drawing.Color.White;
+            this.tb_trigger_state.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.tb_trigger_state.Location = new System.Drawing.Point(2, 2);
             this.tb_trigger_state.Name = "tb_trigger_state";
             this.tb_trigger_state.ReadOnly = true;
             this.tb_trigger_state.Size = new System.Drawing.Size(49, 20);
@@ -267,9 +275,11 @@
             this.label3.TabIndex = 10;
             this.label3.Text = "mV";
             // 
-            // tb_batt_lvl
+            // tb_batt_lvlr
             // 
-            this.tb_batt_lvl.Location = new System.Drawing.Point(159, 53);
+            this.tb_batt_lvl.BackColor = System.Drawing.Color.White;
+            this.tb_batt_lvl.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.tb_batt_lvl.Location = new System.Drawing.Point(2, 2);
             this.tb_batt_lvl.Name = "tb_batt_lvl";
             this.tb_batt_lvl.ReadOnly = true;
             this.tb_batt_lvl.Size = new System.Drawing.Size(49, 20);
@@ -366,6 +376,59 @@
             this.tb_info.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.tb_info.Size = new System.Drawing.Size(260, 64);
             this.tb_info.TabIndex = 15;
+            //
+            // PanelWrappers
+            // pnl_rfid_border
+            this.pnl_rfid_border = new System.Windows.Forms.Panel();
+            this.pnl_rfid_border.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.pnl_rfid_border.Controls.Add(this.tb_rfid_version);
+            this.pnl_rfid_border.Location = new System.Drawing.Point(448, 14);
+            this.pnl_rfid_border.Name = "pnl_rfid_border";
+            this.pnl_rfid_border.Padding = new System.Windows.Forms.Padding(2);
+            this.pnl_rfid_border.Size = new System.Drawing.Size(71, 17);
+            this.pnl_rfid_border.TabIndex = 29;
+            this.groupBox1.Controls.Add(this.pnl_rfid_border);
+            // pnl_trigger_border
+            this.pnl_trigger_border = new System.Windows.Forms.Panel();
+            this.pnl_trigger_border.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.pnl_trigger_border.Controls.Add(this.tb_trigger_state);
+            this.pnl_trigger_border.Location = new System.Drawing.Point(378, 51);
+            this.pnl_trigger_border.Name = "pnl_trigger_border";
+            this.pnl_trigger_border.Padding = new System.Windows.Forms.Padding(2);
+            this.pnl_trigger_border.Size = new System.Drawing.Size(53, 17);
+            this.pnl_trigger_border.TabIndex = 33;
+            this.groupBox1.Controls.Add(this.pnl_trigger_border);
+            // pnl_batt_border
+            this.pnl_batt_border = new System.Windows.Forms.Panel();
+            this.pnl_batt_border.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.pnl_batt_border.Controls.Add(this.tb_batt_lvl);
+            this.pnl_batt_border.Location = new System.Drawing.Point(157, 51);
+            this.pnl_batt_border.Name = "pnl_batt_border";
+            this.pnl_batt_border.Padding = new System.Windows.Forms.Padding(2);
+            this.pnl_batt_border.Size = new System.Drawing.Size(53, 17);
+            this.pnl_batt_border.TabIndex = 32;
+            this.groupBox1.Controls.Add(this.pnl_batt_border);
+            // pnl_bt_border
+            this.pnl_bt_border = new System.Windows.Forms.Panel();
+            this.pnl_bt_border.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.pnl_bt_border.Controls.Add(this.tb_bt_version);
+            this.pnl_bt_border.Location = new System.Drawing.Point(316, 14);
+            this.pnl_bt_border.Name = "pnl_bt_border";
+            this.pnl_bt_border.Padding = new System.Windows.Forms.Padding(2);
+            this.pnl_bt_border.Size = new System.Drawing.Size(53, 17);
+            this.pnl_bt_border.TabIndex = 31;
+            this.groupBox1.Controls.Add(this.pnl_bt_border);
+            // pnl_silab_border
+            this.pnl_silab_border = new System.Windows.Forms.Panel();
+            this.pnl_silab_border.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.pnl_silab_border.Controls.Add(this.tb_silab_version);
+            this.pnl_silab_border.Location = new System.Drawing.Point(124, 14);
+            this.pnl_silab_border.Name = "pnl_silab_border";
+            this.pnl_silab_border.Padding = new System.Windows.Forms.Padding(2);
+            this.pnl_silab_border.Size = new System.Drawing.Size(53, 17);
+            this.pnl_silab_border.TabIndex = 30;
+            this.groupBox1.Controls.Add(this.pnl_silab_border);
+            //
             // 
             // MainForm
             // 
@@ -426,6 +489,11 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.TextBox tb_rfid_version;
         private System.Windows.Forms.Button btn_bt_config;
+        private System.Windows.Forms.Panel pnl_rfid_border;
+        private System.Windows.Forms.Panel pnl_silab_border;
+        private System.Windows.Forms.Panel pnl_bt_border;
+        private System.Windows.Forms.Panel pnl_batt_border;
+        private System.Windows.Forms.Panel pnl_trigger_border;
     }
 }
 

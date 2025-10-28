@@ -48,6 +48,9 @@ namespace CS710_PC_Client
         {
             InitializeComponent();
 
+            btn_connect.BackColor = Color.LightSkyBlue;
+            btn_connect.FlatStyle = FlatStyle.Flat;
+
             this.CenterToScreen();
 
             UsbNotification.RegisterUsbDeviceNotification(this.Handle);
